@@ -3,7 +3,8 @@ La idea principal es que partiendo de un dibujo con trazos en blanco y negro se 
 
 ## Los pasos a seguir son:  
 
-# 1. Conseguir un dibujo en blanco-negro con formato *.jpg, este se puede realizar a mano y escanearse para obtener el fichero jpg o se puede obtener por otros medios. Como el objetivo, es crear un grabado, se obtendrán mejores resultados cuando el trazado del dibujo esté lo mejor marcado posible (más oscuro posible).
+# 1. Conseguir un dibujo en blanco-negro con formato *.jpg.
+ * Este se puede realizar a mano y escanearse para obtener el fichero jpg o se puede obtener por otros medios. Como el objetivo, es crear un grabado, se obtendrán mejores resultados cuando el trazado del dibujo esté lo mejor marcado posible (más oscuro posible).
 # 2. Una vez obtenido el fichero:
 * abrimos el programa "inskcape"
 * damos a "Archivo -> Importar" y abrimos el fichero *.jpg seleccionado
